@@ -1,0 +1,6 @@
+00:00 +0: loading /private/tmp/divein-eval.5VUenO/refactor/test/divein_eval_home_test.dart
+00:00 +0: offline connection controls
+00:00 +1: start a local session from home
+00:00 +2: pause and resume preserve elapsed work
+00:00 +3: resume after the deadline
+00:00 +4: All tests passed!

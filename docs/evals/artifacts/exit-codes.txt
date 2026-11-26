@@ -1,0 +1,6 @@
+baseline-suite 1
+baseline-analyze 1
+baseline-home 1
+refactor-suite 0
+refactor-analyze 0
+refactor-home 0

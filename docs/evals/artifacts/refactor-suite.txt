@@ -1,0 +1,9 @@
+00:00 +0: loading /private/tmp/divein-eval.5VUenO/refactor/test/focus_session_test.dart
+00:00 +0: /private/tmp/divein-eval.5VUenO/refactor/test/focus_session_test.dart: expiry is calculated without a single refresh
+00:00 +1: /private/tmp/divein-eval.5VUenO/refactor/test/focus_session_test.dart: reset and pause respect the subsecond boundary
+00:00 +2: loading /private/tmp/divein-eval.5VUenO/refactor/test/widget_test.dart
+00:00 +2: /private/tmp/divein-eval.5VUenO/refactor/test/widget_test.dart: offline connection controls
+00:01 +3: /private/tmp/divein-eval.5VUenO/refactor/test/widget_test.dart: start a local session from home
+00:01 +4: /private/tmp/divein-eval.5VUenO/refactor/test/widget_test.dart: pause and resume preserve elapsed work
+00:01 +5: /private/tmp/divein-eval.5VUenO/refactor/test/widget_test.dart: resume after the deadline
+00:01 +6: All tests passed!

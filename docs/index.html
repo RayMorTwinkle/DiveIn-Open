@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#051e27">
+<meta name="description" content="DiveIn 潜流，一个可以和同网伙伴一起使用的番茄钟。打开即用，在本地生成自己的白噪音。">
+<meta name="divein-host" content="static">
+<title>DiveIn 潜流 · 专注工作台</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' rx='20' fill='%23051e27'/%3E%3Cpath fill='none' stroke='%23a2f2d6' stroke-width='5' d='M10 45q15-28 30-5t30-8M10 55q16-26 30-5t30-8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./clock.js"></script><script defer src="./chart.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+<header><a class="brand" href="#studio" aria-label="DiveIn 专注工作台"><span class="mark">≋</span> DiveIn</a><nav aria-label="页面导航"><a href="#sound">声景</a><a href="#room">同网房间</a><a href="#film">短片</a></nav></header>
+<main>
+<section id="studio" class="studio" aria-label="番茄计时器">
+<canvas id="water" aria-hidden="true"></canvas>
+<div class="intro"><div class="edition">潜流 <b>/</b> 专注工作台</div><h1>潜入专注。</h1><p>选一段时间，打开属于你的声景。<br>一个人开始，也可以与同网的伙伴同行。</p>
+<div class="seg" aria-label="计时模式"><button data-mode="focus" aria-pressed="true">专注</button><button data-mode="short" aria-pressed="false">短休息</button><button data-mode="long" aria-pressed="false">长休息</button></div></div>
+<div class="instrument"><div class="dial"><div class="ticks"></div><div class="dial-copy"><div id="scope">单机 · 专注</div><div id="digits" role="timer" aria-label="剩余时间">25:00</div><div class="dial-state"><i></i><span id="phase">准备就绪</span></div></div></div>
+<div class="controls"><button id="toggle" class="primary">开始专注</button><button id="reset" class="secondary">重置</button></div></div>
+</section>
+<div class="workbench">
+<section id="sound" class="module sound"><div class="eyebrow"><span class="symbol" aria-hidden="true">∿</span> 本机音频</div><h2>背景声景</h2><p>白噪音在此刻生成，音量由你掌握。</p>
+<div class="soundline"><label for="tone">音色</label><select id="tone"><option value="white">白噪音</option><option value="deep">深水低频</option></select><button id="listen" aria-pressed="false">开启声音</button></div>
+<div class="volume"><label for="volume">音量</label><input type="range" id="volume" min="0" max="100" value="30"><output for="volume" id="level">30%</output></div>
+<small id="audio-msg" role="status"></small></section>
+<section id="room" class="module room"><div class="eyebrow"><span class="symbol" aria-hidden="true">⌁</span> 局域网</div><h2>同网房间</h2>
+<div id="guide"><p>在电脑上启动房间服务，再让伙伴打开终端显示的同网地址。</p><code>node server.mjs</code></div>
+<div id="lobby" hidden><p>创建房间，或输入伙伴给你的六位房间码。</p><button id="create">创建房间</button>
+<form id="join"><label for="code">房间码</label><input id="code" name="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="六位数字" required><button>加入</button></form></div>
+<div id="joined" hidden><p>共享计时器 · 所有成员都可以开始和暂停。</p><strong id="room-code"></strong> <button id="leave">退出房间</button><small>请伙伴在同一服务地址输入房间码。</small></div>
+<small id="net-msg" role="status"></small></section>
+</div>
+<section id="film"><div class="film-text"><div class="eyebrow">DiveIn 短片</div><h2>听见潜流。</h2><p>跟随旁白，走进一次同网专注。</p></div><video controls playsinline preload="none" aria-label="DiveIn 中文宣传片" src="./media/promo.mp4">请使用支持 MP4 的浏览器。</video></section>
+</main>
+<footer><a class="brand" href="#studio">DiveIn</a><a href="./evals/refactor-1126-report.md">工程评测记录</a><span>RayMorTwinkle</span></footer>
+</body></html>

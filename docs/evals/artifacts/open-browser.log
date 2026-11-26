@@ -1,0 +1,10 @@
+Ego Lite 浏览器交互回显摘录。两个标签页访问同一台电脑的回环服务。
+guest start -> host state 计时中
+host pause -> guest state 已暂停
+leave restores solo true
+static site: pause + reload persists 04:58
+Web Audio start -> tone -> stop { tone: 'deep', message: '' }
+mobile layout { viewport: 390, content: 390 }
+client offline 连接中断，暂按最后快照显示。正在重新连接…
+client reconnected 房间已连接，可分享当前页面地址。
+offline file entry { protocol: 'file:', state: '计时中' }

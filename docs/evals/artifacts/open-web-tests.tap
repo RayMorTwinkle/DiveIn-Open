@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: 在一次回调中跨过整段专注，抵达截止点后可重新开始
+ok 1 - 在一次回调中跨过整段专注，抵达截止点后可重新开始
+  ---
+  duration_ms: 0.505333
+  type: 'test'
+  ...
+# Subtest: 加入者与创建者共享快照；暂停后再继续保留毫秒余量
+ok 2 - 加入者与创建者共享快照；暂停后再继续保留毫秒余量
+  ---
+  duration_ms: 43.296917
+  type: 'test'
+  ...
+# Subtest: 两个同版本命令并发时只接受一个，迟到或重发可取回权威状态
+ok 3 - 两个同版本命令并发时只接受一个，迟到或重发可取回权威状态
+  ---
+  duration_ms: 15.062959
+  type: 'test'
+  ...
+# Subtest: 房间彼此隔离；空闲回收；未知操作无副作用
+ok 4 - 房间彼此隔离；空闲回收；未知操作无副作用
+  ---
+  duration_ms: 14.419792
+  type: 'test'
+  ...
+# Subtest: 本地入口启用同网控件，文件服务支持媒体范围读取
+ok 5 - 本地入口启用同网控件，文件服务支持媒体范围读取
+  ---
+  duration_ms: 8.208166
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 158.455833
